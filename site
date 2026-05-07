@@ -1,0 +1,312 @@
+# 🚀 GUIA COMPLETO - HOSPEDAR NO GITHUB PAGES
+
+## 📋 O QUE VOCÊ VAI PRECISAR
+
+- [ ] Conta no GitHub (grátis)
+- [ ] Todos os arquivos HTML baixados
+- [ ] 10-15 minutos
+
+---
+
+## 🎯 PASSO 1: CRIAR CONTA NO GITHUB
+
+### Se já tem conta, pule para o Passo 2
+
+1. Acesse: https://github.com
+2. Clique em **"Sign up"** (Registrar)
+3. Preencha:
+   - Email
+   - Senha
+   - Username (escolha algo profissional, ex: `fornecedores-angola`)
+4. Confirme email
+5. Faça login
+
+---
+
+## 📁 PASSO 2: CRIAR REPOSITÓRIO
+
+1. No GitHub, clique no **"+"** (canto superior direito)
+2. Selecione **"New repository"**
+
+3. Preencha:
+   ```
+   Repository name: fornecedores-angola
+   Description: Website de fornecedores para importação
+   ✅ Public (deixe público)
+   ✅ Add a README file (marque esta opção)
+   ```
+
+4. Clique em **"Create repository"**
+
+**Pronto! Seu repositório foi criado!** 🎉
+
+---
+
+## 📤 PASSO 3: FAZER UPLOAD DOS ARQUIVOS
+
+### Opção A: Upload Direto pelo Site (MAIS FÁCIL)
+
+1. Dentro do seu repositório, clique em **"Add file"** → **"Upload files"**
+
+2. Arraste TODOS estes arquivos:
+   ```
+   ✅ index.html
+   ✅ checkout.html
+   ✅ pacote-perucas.html
+   ✅ pacote-geral.html
+   ✅ pacote-roupas.html
+   ✅ pacote-perfumes.html
+   ✅ pacote-cosmeticos.html
+   ✅ pacote-pagamentos.html
+   ✅ pacote-transportadores.html
+   ✅ README.md
+   ✅ MODELO-DE-NEGOCIO.md
+   ✅ GUIA-CONFIGURACAO.md
+   ```
+
+3. Escreva na caixa "Commit message":
+   ```
+   Adicionar todos os arquivos do website
+   ```
+
+4. Clique em **"Commit changes"**
+
+### Opção B: Upload via GitHub Desktop (INTERMEDIÁRIO)
+
+1. Baixe GitHub Desktop: https://desktop.github.com
+2. Instale e faça login
+3. Clone seu repositório
+4. Copie todos os arquivos para a pasta
+5. Commit e push
+
+---
+
+## 🌐 PASSO 4: ATIVAR GITHUB PAGES
+
+1. No seu repositório, clique em **"Settings"** (⚙️)
+2. No menu lateral esquerdo, clique em **"Pages"**
+3. Em **"Source"**, selecione:
+   - Branch: **main** (ou **master**)
+   - Folder: **/ (root)**
+4. Clique em **"Save"**
+
+**Aguarde 2-3 minutos...**
+
+5. Atualize a página
+6. Verá uma caixa verde:
+   ```
+   ✅ Your site is live at https://seu-username.github.io/fornecedores-angola/
+   ```
+
+---
+
+## 🎉 PASSO 5: TESTAR O SITE
+
+1. Clique no link fornecido
+2. Seu site estará online!
+3. Teste todos os links:
+   - Navegação entre páginas
+   - Botões de compra
+   - Checkout funcionando
+
+**URL final será algo como:**
+```
+https://seu-username.github.io/fornecedores-angola/
+```
+
+---
+
+## 🔧 CONFIGURAÇÕES IMPORTANTES ANTES DE PUBLICAR
+
+### ⚠️ LEMBRE-SE DE CONFIGURAR:
+
+Antes de divulgar, VOCÊ PRECISA:
+
+1. **Adicionar seu WhatsApp** em:
+   - `checkout.html` (linha 438)
+   - Todas as 8 páginas (footer)
+
+2. **Adicionar seu Email** em:
+   - Footer de todas as páginas
+
+3. **Dados Bancários** em:
+   - `checkout.html` (se usar transferência)
+
+**Como editar após publicar:**
+- Clique no arquivo no GitHub
+- Clique no ícone de lápis ✏️
+- Faça as alterações
+- Clique em "Commit changes"
+- Aguarde 1-2 minutos para atualizar
+
+---
+
+## 🎨 PASSO 6: PERSONALIZAR URL (OPCIONAL)
+
+### Usar Domínio Próprio (Ex: www.seunegocio.ao)
+
+1. Compre um domínio (.ao, .com, etc)
+2. No GitHub Pages Settings, adicione "Custom domain"
+3. Configure DNS do domínio:
+   ```
+   Type: CNAME
+   Name: www
+   Value: seu-username.github.io
+   ```
+4. Aguarde 24-48h para propagar
+
+**Domínios .ao:** Compre em registradores angolanos oficiais
+
+---
+
+## 📊 ESTATÍSTICAS DO SITE (OPCIONAL)
+
+### Adicionar Google Analytics
+
+1. Crie conta em: https://analytics.google.com
+2. Copie o código de tracking
+3. Cole antes do `</head>` em TODAS as páginas HTML
+4. Commit e push
+
+Exemplo:
+```html
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+```
+
+---
+
+## 🔄 ATUALIZAR O SITE
+
+### Quando quiser fazer mudanças:
+
+**Opção 1: Editar Direto no GitHub**
+1. Clique no arquivo
+2. Clique no lápis ✏️
+3. Edite
+4. Commit changes
+5. Aguarde 1-2 minutos
+
+**Opção 2: Re-upload**
+1. Clique em "Add file" → "Upload files"
+2. Arraste arquivos atualizados
+3. Marque "Replace files"
+4. Commit changes
+
+---
+
+## ❓ PROBLEMAS COMUNS
+
+### **Site não aparece após 10 minutos**
+- Verifique se escolheu branch correta (main/master)
+- Verifique se o arquivo se chama `index.html` (minúsculas)
+- Tente acessar: `https://seu-username.github.io/fornecedores-angola/index.html`
+
+### **Erro 404**
+- Certifique-se que `index.html` está na raiz do repositório
+- Não dentro de pastas
+
+### **Links quebrados**
+- Use links relativos: `pacote-perucas.html` (sem barra no início)
+- Não use: `/pacote-perucas.html` ou `C:/Users/...`
+
+### **Mudanças não aparecem**
+- Aguarde 2-3 minutos
+- Limpe cache do navegador (Ctrl + Shift + R)
+- Tente em aba anônima
+
+---
+
+## 📱 DIVULGAR O SITE
+
+Agora que está online, divulgue em:
+
+### **Redes Sociais:**
+```
+🌍 Quer começar um negócio de IMPORTAÇÃO?
+
+Acesse: https://seu-username.github.io/fornecedores-angola
+
+✅ Contactos de fornecedores verificados
+✅ China, Brasil e Angola
+✅ Perucas, Roupas, Cosméticos e mais!
+✅ Lucros de 200-400%
+
+#Importacao #NegocioAngola #Empreendedorismo
+```
+
+### **WhatsApp Status:**
+Poste o link com uma imagem atrativa
+
+### **Grupos:**
+Compartilhe em grupos de empreendedores
+
+### **Facebook Ads / Instagram Ads:**
+Invista AOA 5.000-10.000/mês em anúncios
+
+---
+
+## 🎯 CHECKLIST FINAL
+
+Antes de divulgar, confirme:
+
+- [ ] Site está online e acessível
+- [ ] Todos os links funcionam
+- [ ] WhatsApp configurado em todos os arquivos
+- [ ] Email configurado
+- [ ] Dados bancários corretos (se usar)
+- [ ] Testou o checkout completo
+- [ ] Testou em mobile e desktop
+- [ ] Preparou PDFs dos contactos para enviar aos clientes
+
+---
+
+## 📈 PRÓXIMOS PASSOS
+
+1. ✅ Site hospedado no GitHub Pages
+2. ⏭️ Configurar WhatsApp e dados
+3. ⏭️ Testar tudo
+4. ⏭️ Divulgar nas redes sociais
+5. ⏭️ Começar a vender!
+
+---
+
+## 💡 DICAS PRO
+
+1. **URL Curta:** Use bit.ly para criar link curto
+2. **QR Code:** Gere QR code do site para materiais físicos
+3. **Backup:** Sempre tenha cópia dos arquivos no PC
+4. **Atualizações:** Mantenha preços e contactos atualizados
+
+---
+
+## 🆘 PRECISA DE AJUDA?
+
+**Problemas técnicos:**
+- GitHub Support: https://support.github.com
+- Documentação GitHub Pages: https://pages.github.com
+
+**Dúvidas sobre o site:**
+- Reveja o README.md
+- Consulte GUIA-CONFIGURACAO.md
+
+---
+
+## 🎉 PARABÉNS!
+
+Seu site está no ar! 🚀
+
+**URL do seu site:**
+```
+https://[seu-username].github.io/fornecedores-angola/
+```
+
+Agora é só divulgar e começar a vender! 💰
+
+**Boa sorte no seu negócio! 🌟**
